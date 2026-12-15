@@ -50,7 +50,7 @@ draw_bold_text_with_bright_colors = true
 # white = "0xECEFF4"
 
 [font]
-size = 15
+size = 11
 
 [font.offset]
 x = 0
@@ -61,19 +61,19 @@ x = 0
 y = 0
 
 [font.normal]
-family = "Recursive Mono Casual Static"
+family = "RecMonoCasual Nerd Font"
 style = "Regular"
 
 [font.bold]
-family = "Recursive Mono Casual Static"
+family = "RecMonoCasual Nerd Font"
 style = "Bold"
 
 [font.italic]
-family = "Recursive Mono Casual Static"
+family = "RecMonoCasual Nerd Font"
 style = "Italic"
 
 [font.bold_italic]
-family = "Recursive Mono Casual Static"
+family = "RecMonoCasual Nerd Font"
 style = "Bold Italic"
 
 [selection]
